@@ -18,6 +18,9 @@ Seventeen C projects covering the core of an operating system: process creation 
 **[Login Detection Home Lab](https://github.com/almeidaj4atwit/login-detection-home-lab)**
 A Windows + Wazuh SIEM home lab: enabling logon auditing, generating failed/successful login attempts, reading the resulting Windows Security events (4625/4624), and watching the same activity surface as alerts in Wazuh.
 
+**[AD User Onboarding Automation](https://github.com/almeidaj4atwit/ad-user-onboarding-automation)**
+A PowerShell script that replaces a manual new-hire checklist in Active Directory — account creation, OU placement, security group membership, and a home folder with the correct NTFS permissions — with one repeatable run, with `-WhatIf` support and CSV bulk onboarding.
+
 ## Skills
 **IT Support:** help desk, hardware/software troubleshooting, RDP, ticketing
 **Microsoft:** 365, Active Directory, Group Policy, Windows Server, PowerShell, Windows 10/11
