@@ -3,7 +3,7 @@
 Cybersecurity student at Wentworth Institute of Technology (B.S. Cybersecurity, expected 2028), looking for a Spring 2027 IT Help Desk / IT Support co-op. I like taking things apart (systems, logs, networks) to understand how they actually work, then writing that up clearly enough for someone else to follow.
 
 - B.S. Cybersecurity — Wentworth Institute of Technology
-- Student IT Support Technician experience (Dell Tech Crew) — restored ~40 devices for 25+ clients
+- Student IT Support Technician, Dell Tech Crew (official Dell-run student technician program) — restored ~40 devices for 25+ clients
 - CCST Networking & CCST Cybersecurity certified; Certiport IT Specialist – Cybersecurity, IT Specialist – Networking, Network Security Support Technician
 - Based in New Bedford, MA
 
