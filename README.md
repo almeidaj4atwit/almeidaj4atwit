@@ -1,11 +1,11 @@
-# Hi, I'm Jaivon Almeida 👋
+# Hi, I'm Jaivon Almeida
 
-Cybersecurity student at Wentworth Institute of Technology (B.S. Cybersecurity, expected 2028), looking for a **Spring 2027 IT Help Desk / IT Support co-op**. I like taking things apart (systems, logs, networks) to understand how they actually work, then writing that up clearly enough for someone else to follow.
+Cybersecurity student at Wentworth Institute of Technology (B.S. Cybersecurity, expected 2028), looking for a Spring 2027 IT Help Desk / IT Support co-op. I like taking things apart (systems, logs, networks) to understand how they actually work, then writing that up clearly enough for someone else to follow.
 
-- 🎓 B.S. Cybersecurity — Wentworth Institute of Technology
-- 💼 Student IT Support Technician experience (Dell Tech Crew) — restored ~40 devices for 25+ clients
-- 🔒 CCST Networking & CCST Cybersecurity certified; Certiport IT Specialist – Cybersecurity, IT Specialist – Networking, Network Security Support Technician
-- 📍 New Bedford, MA
+- B.S. Cybersecurity — Wentworth Institute of Technology
+- Student IT Support Technician experience (Dell Tech Crew) — restored ~40 devices for 25+ clients
+- CCST Networking & CCST Cybersecurity certified; Certiport IT Specialist – Cybersecurity, IT Specialist – Networking, Network Security Support Technician
+- Based in New Bedford, MA
 
 ## Projects
 
@@ -31,5 +31,5 @@ A small enterprise network from scratch: Active Directory with 20 users and 5 se
 **Security:** OPNsense firewall configuration, endpoint/network security, incident handling
 **Virtualization:** VirtualBox, VMware
 
-## Let's connect
-📧 almeidaj4@wit.edu
+## Contact
+almeidaj4@wit.edu
