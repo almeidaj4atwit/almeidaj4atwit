@@ -21,6 +21,9 @@ A Windows + Wazuh SIEM home lab: enabling logon auditing, generating failed/succ
 **[AD User Onboarding Automation](https://github.com/almeidaj4atwit/ad-user-onboarding-automation)**
 A PowerShell script that replaces a manual new-hire checklist in Active Directory — account creation, OU placement, security group membership, and a home folder with the correct NTFS permissions — with one repeatable run, with `-WhatIf` support and CSV bulk onboarding.
 
+**[Windows Server AD + Firewall Home Lab](https://github.com/almeidaj4atwit/windows-server-ad-firewall-home-lab)**
+A small enterprise network from scratch: Active Directory with 20 users and 5 security groups across departments, Group Policy automated via PowerShell, DHCP/DNS, and 4 VLANs (management, staff, servers, guest) segmented and filtered by an OPNsense firewall.
+
 ## Skills
 **IT Support:** help desk, hardware/software troubleshooting, RDP, ticketing
 **Microsoft:** 365, Active Directory, Group Policy, Windows Server, PowerShell, Windows 10/11
